@@ -60,9 +60,6 @@ Business Insights
 - Process Flow
 - Business Rules
 
-## Screenshots
-
-[Add screenshots here]
 
 ## Future Enhancements
 
